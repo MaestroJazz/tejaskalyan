@@ -1,0 +1,9 @@
+# Keep old template examples, the superseded résumé and unused portrait
+# out of the GitHub Pages build. These files remain in the public repo.
+exclude:
+  - portfolio-details.html
+  - service-details.html
+  - starter-page.html
+  - forms
+  - assets/TejasKalyanResume_Dec2024.pdf
+  - assets/img/my-profile-img.jpeg
